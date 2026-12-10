@@ -20,3 +20,5 @@ int main(){
 
     return 0;
 }
+//when using pointers, be careful that your code isn't dereferencing null or pointing to free memory 
+//this will cause undefined behaviour
