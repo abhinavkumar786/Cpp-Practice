@@ -6,5 +6,17 @@ int main(){
 
     //nullptr = keyword represents a null pointer literal
     //nullptr are helpful when determining if an address was successfully assigned to a pointer
+    int *pointer=nullptr;
+    int x=123;
+    // pointer = &x;
+    if(pointer == nullptr){
+        cout<<"address was not assigned\n";
+        // cout<<*pointer;
+    }
+    else{
+        cout<<"address was assigned\n";
+        cout<<*pointer;
+    }
+
     return 0;
 }
