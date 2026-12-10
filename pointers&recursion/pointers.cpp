@@ -16,6 +16,7 @@ int main(){
     int *pAge=&age;
     string *pName = &name;
     cout<<*pName<<"\n";
-    cout<<*pAge;
+    cout<<*pAge<<"\n";
+    cout<<*pfreepizza;
     return 0;
 }
