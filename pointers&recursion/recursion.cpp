@@ -6,8 +6,10 @@ int main(){
     return 0;
 }
 void walk(int steps){
-    for(int i = 0; i<steps;i++){
+    // for(int i = 0; i<steps;i++)
+    if(steps>0){
         cout<<"you take a step!\n";
+        walk(steps-1);
     }
 }
 
