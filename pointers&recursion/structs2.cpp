@@ -7,6 +7,7 @@ struct Car{
     string color;
 };
 void printCar(Car &car);
+void paintCar(Car &car, string color);
 int main(){
     Car car1;
     car1.model = "Mustang";
@@ -18,7 +19,11 @@ int main(){
     car2.year = 2026;
     car2.color = "GREY";
     cout<<&car1<<'\n';
+    paintCar(car1,"silver");
+    paintCar(car2,"gold");
     printCar(car1);
+    printCar(car2);
+    
     return 0;
 }
 void printCar(Car &car){
@@ -28,3 +33,7 @@ void printCar(Car &car){
     cout<<car.color<<'\n';
 }
 //with & or without
+void paintCar(Car &car, string color){
+    car.color = color;
+    //if we use copies not reference then the color wont change
+}
