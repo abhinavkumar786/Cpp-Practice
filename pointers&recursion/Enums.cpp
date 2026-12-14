@@ -3,6 +3,8 @@
 #include<iostream>
 using namespace std;
 enum Day {sunday=0, monday=1, tuesday=2, wednesday=3,thursday=4, friday=5,saturday=6};
+enum Flavor {vanilla, chocolate, strawberry, mint};
+//if we didnt assign integer values to these names like vanilla ......, then it implicitly assigns first value to 0 then 1 then 2......
 int main(){
 
     // string today = "sunday";
