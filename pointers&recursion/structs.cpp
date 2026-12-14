@@ -27,5 +27,11 @@ int main(){
     cout<<student2.enrolled<<"\n";
     return 0;
 
- 
 }
+// You could create three separate variables
+// But what happens when you have 100 students?
+// Managing 300 separate variables would become difficult.
+// We can group all the information related to one student into a single structure.
+// student is Structure data type,The type you created using the struct keyword.
+
+//student1,Variable (object), An actual variable created using the student structure.
