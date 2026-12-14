@@ -18,6 +18,14 @@ int main(){
     cout<<student1.gpa<<"\n";
     cout<<student1.enrolled<<"\n";
 
+       student student2;
+    student2.name = "Patrick";
+    student2.gpa = 9;
+    student2.enrolled = true;
+    cout<<student2.name<<"\n";
+    cout<<student2.gpa<<"\n";
+    cout<<student2.enrolled<<"\n";
+    return 0;
 
  
 }
