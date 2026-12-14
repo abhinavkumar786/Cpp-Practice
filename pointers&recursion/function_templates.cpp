@@ -1,15 +1,18 @@
 #include<iostream>
 using namespace std;
-template<typename T>
-T maxi(T x, T y){
+template<typename T, typename U>
+auto maxi(T x, U y){
     return (x>y)? x:y;
 }
 int main(){
-    cout<<maxi(1.9,2.1)<<'\n';
+    cout<<maxi(1,2.1)<<'\n';
     return 0;
 }
 
-
+// T maxi(T x, T y){
+//     return (x>y)? x:y;
+// }
+//can take 1 data type
 
 
 
