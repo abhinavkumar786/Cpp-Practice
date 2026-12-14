@@ -1,9 +1,38 @@
 #include<iostream>
 using namespace std;
-int max(int x,int y){
+template<typename T>
+T maxi(T x, T y){
     return (x>y)? x:y;
 }
 int main(){
-    cout<<max(1,2)<<'\n';
+    cout<<maxi(1.9,2.1)<<'\n';
     return 0;
 }
+
+
+
+
+
+
+
+
+
+
+
+// int max(int x,int y){
+//     return (x>y)? x:y;
+// }
+
+// double max(double x,double y){
+//     return (x>y)? x:y;
+// }
+
+// char max(char x,char y){
+//     return (x>y)? x:y;
+// }
+// int main(){
+//     // cout<<max(1.9,2.1)<<'\n';
+//     cout<<max('1','2')<<'\n';
+//     return 0;
+// }
+//with overloaded functions, not the function templates
