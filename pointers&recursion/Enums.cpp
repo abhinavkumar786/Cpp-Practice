@@ -8,27 +8,27 @@ int main(){
     // string today = "sunday";
     //cant use string within switches as below, switch quantity not an integer
     //so we will use this below
-    Day today= sunday;
+    Day today= friday;
     switch(today){
 
         // case "sunday":, change to enum data type
-        case sunday:
+        case 0:
             cout << "It is Sunday!\n";
             break;
 
-        case monday:
+        case 1:
             cout << "It is Monday!\n";
             break;
 
-        case tuesday:
+        case 2:
             cout << "It is Tuesday!\n";
             break;
 
-        case wednesday:
+        case 3:
             cout << "It is Wednesday!\n";
             break;
 
-        case thursday:
+        case 4:
             cout << "It is Thursday!\n";
             break;
 
@@ -36,11 +36,11 @@ int main(){
         //     cout << "It is Friday!\n";
         //     break;
 
-        case friday:
+        case 5:
             cout << "It is Friday!\n";
             break;
 
-        case saturday:
+        case 6:
             cout << "It is Saturday!\n";
             break;
     }
