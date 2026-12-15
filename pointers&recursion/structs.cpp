@@ -34,4 +34,4 @@ int main(){
 // We can group all the information related to one student into a single structure.
 // student is Structure data type,The type you created using the struct keyword.
 
-//student1,Variable (object), An actual variable created using the student structure.
+//student1,Variable (object), An actual variable created using the student. structure.
