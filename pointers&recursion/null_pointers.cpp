@@ -8,7 +8,7 @@ int main(){
     //nullptr are helpful when determining if an address was successfully assigned to a pointer
     int *pointer=nullptr;
     int x=123;
-    // pointer = &x;
+    pointer = &x;
     if(pointer == nullptr){
         cout<<"address was not assigned\n";
         // cout<<*pointer;
